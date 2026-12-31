@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.env
+
+# Generated scan output
+output/
+
+# Build artifacts (exe is attached as a Release asset instead)
+dist/
+build/launcher/runtime/
+build/launcher/shahrakh-net.exe
+build/launcher/shahrakh-net-linux
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
